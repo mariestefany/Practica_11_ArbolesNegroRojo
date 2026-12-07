@@ -1,8 +1,5 @@
 # Práctica Semana 11: Árboles Rojo-Negro, inserción y fixup
 
-**Universidad Nacional del Altiplano**: Facultad de Ingeniería Mecánica, Eléctrica, Electrónica y Sistemas
-**Escuela Profesional de Ingeniería de Sistemas**: Algoritmos y Estructuras de Datos (SIS210), 2026-II
-**Docente:** Dr. Aldo Hernán Zanabria Gálvez
 
 **Estudiantes:** Stefany Marie Pampa Yucra, Mehry Estefany Quispe Zela y Angheli Luana Cuevas Yucra
 
