@@ -1,8 +1,6 @@
 # Práctica Semana 11: Árboles Rojo-Negro, inserción y fixup
 
 
-**Estudiantes:** Stefany Marie Pampa Yucra, Mehry Estefany Quispe Zela y Angheli Luana Cuevas Yucra
-
 ## Descripción
 
 Implementación de un árbol Rojo-Negro (inserción con rotaciones y fixup, búsqueda y altura negra) en C++17 y Python 3.12, con un experimento que compara su altura frente a BST y AVL, y una aplicación real (SIGA-RN) para matricular estudiantes de la UNAP.
